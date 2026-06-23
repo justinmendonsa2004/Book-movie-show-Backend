@@ -1,14 +1,14 @@
-const movieRepo = require("../repositories/movieRepo");
+// const movieRepo = require("../repositories/movieRepo");
 
-const getMovies = (callback) => {
-  movieRepo.getAllMovies(callback);
-};
+// const getMovies = (callback) => {
+//   movieRepo.getAllMovies(callback);
+// };
 
-const addMovie = (movieData, callback) => {
-  movieRepo.createMovie(movieData, callback);
-};
+// const addMovie = (movieData, callback) => {
+//   movieRepo.createMovie(movieData, callback);
+// };
 
-module.exports = {
-  getMovies,
-  addMovie,
-};
+// module.exports = {
+//   getMovies,
+//   addMovie,
+// };

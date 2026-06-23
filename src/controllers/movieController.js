@@ -1,6 +1,5 @@
 const movieService = require("../services/movieService");
 const GetMoviesDTO = require("../dto/getMovieListDTO");
-const CreateMovieDTO = require("../dto/APIRequests/createMovie");
 
 const getMovies = (req, res) => {
   movieService.getMovies((err, result) => {
